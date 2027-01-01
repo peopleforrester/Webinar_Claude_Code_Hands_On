@@ -26,9 +26,9 @@
 | CLAUDE.md — all 4 levels | Auto-Memory (disabled for workshop) |
 | Skills, hooks, subagents | Web search |
 | Local filesystem access | |
-| Opus 5 + Sonnet 5 via Bedrock (200K context) | |
+| Opus 5.5 + Sonnet 5.5 via Bedrock (200K context) | |
 
-**Confirmed capacity**: Both Opus 5 and Sonnet 5 available via Bedrock with 200K context. No rate limit for 30 concurrent users.
+**Confirmed capacity**: Both Opus 5.5 and Sonnet 5.5 available via Bedrock with 200K context. No rate limit for 30 concurrent users.
 
 **Setup wizard**: v2.1.92 added an interactive Bedrock setup wizard (`/setup-bedrock`). Use this if anyone needs to reconfigure auth during the session.
 

@@ -58,7 +58,7 @@ Printable command and shortcut reference for the Claude Code hands-on workshop.
 | `/simplify` | Review changed code for reuse, quality, and efficiency |
 | `/batch` | Run a prompt across multiple files |
 | `/powerup` | Interactive lessons on Claude Code features |
-| `/release-notes` | Show what's new in this Claude Code version |
+| `/changelog` | Show what's new in this Claude Code version (`/release-notes` still works) |
 
 ### Extensibility & Discovery *(honorable mentions)*
 

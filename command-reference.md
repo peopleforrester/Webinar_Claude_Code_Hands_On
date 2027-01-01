@@ -72,7 +72,7 @@ A printable cheat sheet for the Claude Code hands-on workshop.
 | Command | Purpose |
 |---------|---------|
 | `/powerup` | Interactive lessons on Claude Code features |
-| `/release-notes` | Show the changelog for the currently installed Claude Code version |
+| `/changelog` | Show the changelog for the currently installed Claude Code version (`/release-notes` still works as an alias) |
 
 ### Extensibility & Management
 *Honorable mentions — not part of the core workshop walkthrough, but these are the discovery commands for extending Claude Code beyond what's built in.*
@@ -190,7 +190,7 @@ In Plan Mode, Claude can **read everything** but **modify nothing**. It becomes 
 
 Thinking is on by default at **medium** effort. Set `/effort high` at the start of a session for more thorough reasoning. The keyword `ultrathink` in your prompt triggers max effort for a single turn.
 
-**Pro tip:** Sonnet 5 is available on Bedrock (`Alt+P` to switch). Use it for routine tasks — near-Opus quality, faster response times, and lower token usage. Switch to Opus for architecture decisions and hard debugging.
+**Pro tip:** Sonnet 5.5 is available on Bedrock (`Alt+P` to switch). Use it for routine tasks — near-Opus quality, faster response times, and lower token usage. Switch to Opus for architecture decisions and hard debugging.
 
 ---
 

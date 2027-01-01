@@ -28,7 +28,7 @@
 | Local filesystem access | |
 | Opus 5.5 + Sonnet 5.5 via Bedrock (200K context) | |
 
-**Confirmed capacity**: Both Opus 5.5 and Sonnet 5.5 available via Bedrock with 200K context. No rate limit for 30 concurrent users.
+**Preflight (verify before the session)**: Have IT confirm that Opus 5.5 and Sonnet 5.5 are enabled in the workshop's Bedrock account and region, with 200K context and enough quota for 30 concurrent users. The capacity check done for the earlier Opus 5 / Sonnet 5 models does not carry over to the new model IDs.
 
 **Setup wizard**: v2.1.92 added an interactive Bedrock setup wizard (`/setup-bedrock`). Use this if anyone needs to reconfigure auth during the session.
 
